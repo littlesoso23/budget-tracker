@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/budget-tracker/static/js/main.c901f081.js",
+    "index.html": "/budget-tracker/index.html",
+    "main.c901f081.js.map": "/budget-tracker/static/js/main.c901f081.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.c901f081.js"
+  ]
+}
